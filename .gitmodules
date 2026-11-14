@@ -20,6 +20,9 @@
 [submodule "infosigasp"]
 	path = infosigasp
 	url = https://github.com/viniciusoike/infosigasp
+[submodule "inmetr"]
+	path = inmetr
+	url = https://github.com/viniciusoike/inmetr
 [submodule "metrosp"]
 	path = metrosp
 	url = https://github.com/viniciusoike/metrosp
