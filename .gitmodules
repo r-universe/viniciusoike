@@ -14,6 +14,9 @@
 [submodule "ekiotable"]
 	path = ekiotable
 	url = https://github.com/viniciusoike/ekiotable
+[submodule "eleicoesbr"]
+	path = eleicoesbr
+	url = https://github.com/viniciusoike/eleicoesbr
 [submodule "ggconsulting"]
 	path = ggconsulting
 	url = https://github.com/viniciusoike/ggconsulting
