@@ -17,6 +17,9 @@
 [submodule "eleicoesbr"]
 	path = eleicoesbr
 	url = https://github.com/viniciusoike/eleicoesbr
+[submodule "empresasbr"]
+	path = empresasbr
+	url = https://github.com/viniciusoike/empresasbr
 [submodule "ggconsulting"]
 	path = ggconsulting
 	url = https://github.com/viniciusoike/ggconsulting
@@ -29,6 +32,9 @@
 [submodule "metrosp"]
 	path = metrosp
 	url = https://github.com/viniciusoike/metrosp
+[submodule "odsp"]
+	path = odsp
+	url = https://github.com/viniciusoike/odsp
 [submodule "realestatebr"]
 	path = realestatebr
 	url = https://github.com/viniciusoike/realestatebr
