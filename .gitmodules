@@ -23,7 +23,7 @@
 [submodule "empresasbr"]
 	path = empresasbr
 	url = https://github.com/viniciusoike/empresasbr
-	branch = *release
+	branch = v0.1.0
 [submodule "ggconsulting"]
 	path = ggconsulting
 	url = https://github.com/viniciusoike/ggconsulting
