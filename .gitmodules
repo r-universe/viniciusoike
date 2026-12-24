@@ -8,6 +8,9 @@
 [submodule "claudeplot"]
 	path = claudeplot
 	url = https://github.com/viniciusoike/claudeplot
+[submodule "criteriobrasil"]
+	path = criteriobrasil
+	url = https://github.com/viniciusoike/criteriobrasil
 [submodule "ekioplot"]
 	path = ekioplot
 	url = https://github.com/viniciusoike/ekioplot
@@ -20,6 +23,7 @@
 [submodule "empresasbr"]
 	path = empresasbr
 	url = https://github.com/viniciusoike/empresasbr
+	branch = *release
 [submodule "ggconsulting"]
 	path = ggconsulting
 	url = https://github.com/viniciusoike/ggconsulting
